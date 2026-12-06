@@ -1,23 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-  <title id="title">Learning Material Design</title>
-  <desc id="desc">以教育心理学组织学习内容、练习反馈和可读呈现。</desc>
-  <rect width="1200" height="430" rx="28" fill="#f3f4fa"/>
-  <text x="66" y="91" font-family="Segoe UI,Arial,sans-serif" font-size="27" fill="#5c6294">LEARNING MATERIAL DESIGN</text>
-  <text x="66" y="150" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="42" font-weight="700" fill="#272d4d">从“看懂”走向“学会”</text>
-  <text x="66" y="193" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" fill="#62677d">内容精加工优先，呈现与排版服务于理解</text>
-  <g font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" text-anchor="middle">
-    <rect x="68" y="251" width="218" height="84" rx="14" fill="#ffffff" stroke="#bcc0da"/>
-    <text x="177" y="286" fill="#353c67">目标与先备知识</text>
-    <text x="177" y="317" fill="#767b91" font-size="18">读者从哪里出发</text>
-    <rect x="357" y="251" width="218" height="84" rx="14" fill="#e4e6f5"/>
-    <text x="466" y="286" fill="#353c67">示例 · 练习 · 反馈</text>
-    <text x="466" y="317" fill="#62677d" font-size="18">让理解可被检验</text>
-    <rect x="646" y="251" width="218" height="84" rx="14" fill="#ffffff" stroke="#bcc0da"/>
-    <text x="755" y="286" fill="#353c67">阅读路径与呈现</text>
-    <text x="755" y="317" fill="#767b91" font-size="18">减少不必要负担</text>
-    <rect x="935" y="251" width="176" height="84" rx="14" fill="#d9e5d8"/>
-    <text x="1023" y="286" fill="#365c42">学会并迁移</text>
-    <text x="1023" y="317" fill="#56705d" font-size="18">不是仅看完</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">学习材料设计：从看懂到学会</title>
+  <desc id="desc">左侧是标题与内容、结构、呈现三层；右侧是一页被红笔批注的示例讲义，包含先备知识、正例与反例、闭卷提取和反馈。</desc>
+
+  <rect width="1200" height="540" rx="28" fill="#F5EFE2"/>
+
+  <g id="title-block">
+    <rect x="64" y="55" width="12" height="12" fill="#B23A2B"/>
+    <text x="86" y="67" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="2.6" fill="#B23A2B">SKILL / 学习材料设计</text>
+
+    <text x="64" y="146" font-family="Songti SC,STSong,SimSun,serif" font-size="66" font-weight="700" fill="#1F2328">从「看懂」</text>
+    <text x="64" y="216" font-family="Songti SC,STSong,SimSun,serif" font-size="66" font-weight="700" fill="#1F2328">到「学会」</text>
+    <path d="M190 230 C232 224 274 234 322 226" fill="none" stroke="#B23A2B" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M196 236 C238 231 280 239 318 233" fill="none" stroke="#B23A2B" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+
+    <text x="64" y="276" font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif" font-size="23" fill="#4B5563">用教育心理学重做内容、练习与反馈。</text>
+    <text x="64" y="310" font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif" font-size="23" fill="#4B5563">而不只是把页面排得更好看。</text>
+
+    <path d="M64 340H528" stroke="#D9CFBC" stroke-width="1.5"/>
+
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif">
+      <text x="64" y="379" font-size="21" font-weight="700" fill="#1F2328">01　内容层</text>
+      <text x="214" y="379" font-size="18" fill="#6B6253">目标 · 先备知识 · 例子 · 反例</text>
+
+      <text x="64" y="423" font-size="21" font-weight="700" fill="#1F2328">02　结构层</text>
+      <text x="214" y="423" font-size="18" fill="#6B6253">切片 · 顺序 · 信号 · 间隔</text>
+
+      <text x="64" y="467" font-size="21" font-weight="700" fill="#1F2328">03　呈现层</text>
+      <text x="214" y="467" font-size="18" fill="#6B6253">阅读路径 · 信息邻近 · 无障碍</text>
+    </g>
+    <path d="M64 392H528" stroke="#E4DAC7" stroke-width="1"/>
+    <path d="M64 436H528" stroke="#E4DAC7" stroke-width="1"/>
+
+    <text x="64" y="514" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#8B8170">hayou2002 / learning-material-design</text>
   </g>
-  <path d="M297 293H341M586 293H630M875 293H919" stroke="#8b91b6" stroke-width="3"/>
+
+  <g id="sample-page">
+    <rect x="594" y="42" width="554" height="468" rx="5" fill="#E8DEC9" transform="rotate(1.1 871 276)"/>
+    <rect x="586" y="36" width="554" height="468" rx="5" fill="#FFFDF8" stroke="#DCD2BE" stroke-width="1.5"/>
+
+    <text x="618" y="74" font-family="ui-monospace,Consolas,monospace" font-size="15" letter-spacing="2" fill="#B23A2B">示例课 / 概念课</text>
+    <text x="1084" y="74" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#A29884" text-anchor="end">p. 03</text>
+
+    <text x="618" y="112" font-family="Songti SC,STSong,SimSun,serif" font-size="30" font-weight="700" fill="#24261F">为什么天空是蓝色的？</text>
+    <text x="618" y="140" font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif" font-size="17" fill="#6F6A5E">目标：能区分散射与反射，并解释颜色变化。</text>
+    <path d="M618 158H1108" stroke="#E3D9C5" stroke-width="1.5"/>
+
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif">
+      <text x="618" y="190" font-size="16" font-weight="700" letter-spacing="1" fill="#7A6F5C">01　先备知识</text>
+      <text x="618" y="220" font-size="19" fill="#33352D">光由不同颜色组成，蓝光更易被空气散射。</text>
+
+      <text x="618" y="266" font-size="16" font-weight="700" letter-spacing="1" fill="#7A6F5C">02　正例 / 反例</text>
+    </g>
+
+    <rect x="618" y="280" width="236" height="80" rx="4" fill="#FBF7EC" stroke="#E2D8C4" stroke-width="1"/>
+    <rect x="630" y="294" width="44" height="18" fill="#F4C95D" opacity="0.5"/>
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif">
+      <text x="638" y="308" font-size="17" font-weight="700" fill="#33352D">正例</text>
+      <text x="634" y="334" font-size="19" fill="#33352D">空气散射蓝光</text>
+      <text x="634" y="354" font-size="17" fill="#6F6A5E">→ 白天天空呈蓝色</text>
+    </g>
+
+    <rect x="868" y="280" width="240" height="80" rx="4" fill="#FBF7EC" stroke="#E2D8C4" stroke-width="1"/>
+    <rect x="880" y="294" width="44" height="18" fill="#F4C95D" opacity="0.5"/>
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif">
+      <text x="888" y="308" font-size="17" font-weight="700" fill="#33352D">反例</text>
+      <text x="880" y="334" font-size="19" fill="#33352D">「反射海水」</text>
+      <text x="880" y="354" font-size="17" fill="#6F6A5E">解释不了内陆蓝天</text>
+    </g>
+    <path d="M878 327L994 327" stroke="#B23A2B" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M1084 292L1096 304M1096 292L1084 304" stroke="#B23A2B" stroke-width="2.5" stroke-linecap="round"/>
+
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif">
+      <text x="618" y="398" font-size="16" font-weight="700" letter-spacing="1" fill="#7A6F5C">03　先答，再看反馈</text>
+      <text x="618" y="426" font-size="19" fill="#33352D">先别翻书：为什么傍晚的天空偏红？</text>
+    </g>
+    <g fill="none" stroke="#B23A2B" transform="rotate(-1.4 683 420)">
+      <rect x="611" y="403" width="90" height="34" rx="13" stroke-width="2.4" opacity="0.9"/>
+      <rect x="614" y="406" width="84" height="29" rx="11" stroke-width="1.2" opacity="0.4"/>
+    </g>
+
+    <path d="M618 447H944" stroke="#DDD2BC" stroke-width="1.5"/>
+    <path d="M618 466H944" stroke="#DDD2BC" stroke-width="1.5"/>
+
+    <path d="M992 402V470" stroke="#B23A2B" stroke-width="2" opacity="0.7"/>
+    <g font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif" fill="#B23A2B">
+      <text x="1006" y="419" font-size="17" font-weight="700">反馈</text>
+      <text x="1006" y="441" font-size="16">指出错因</text>
+      <text x="1006" y="462" font-size="16">给一次修正</text>
+    </g>
+
+    <text x="618" y="492" font-family="Microsoft YaHei,PingFang SC,Segoe UI,sans-serif" font-size="17" fill="#6F6A5E">迁移 → 换成：为什么云是白色的？</text>
+  </g>
 </svg>
